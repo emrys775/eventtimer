@@ -1,0 +1,28 @@
+{
+  "name": "countdown-timer",
+  "version": "1.0.0",
+  "description": "Countdown Timer Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "node generate-icon.js && electron-builder",
+    "generate-icon": "node generate-icon.js",
+    "export-portable": "node export-portable.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.1.0",
+    "electron-builder": "^24.9.1",
+    "png2ico": "^0.4.1",
+    "sharp": "^0.34.3"
+  },
+  "build": {
+    "appId": "com.countdown.timer",
+    "productName": "Countdown Timer",
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Countdown Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Control Panel -->
+    <div id="control-panel" class="control-panel">
+        <div class="control-section">
+            <h3>Text Display</h3>
+            <input type="text" id="text-input" placeholder="Enter text to display..." maxlength="100">
+            <button id="text-btn" class="control-btn">Set Text</button>
+        </div>
+        <div class="control-section">
+            <h3>Timer Settings</h3>
+            <div class="timer-inputs">
+                <input type="number" id="minutes-input" min="0" max="99" value="5" placeholder="Min">
+                <span>:</span>
+                <input type="number" id="seconds-input" min="0" max="59" value="0" placeholder="Sec">
+            </div>
+            <div class="timer-controls">
+                <button id="start-btn" class="control-btn">Start</button>
+                <button id="pause-btn" class="control-btn">Pause</button>
+                <button id="reset-btn" class="control-btn">Reset</button>
+            </div>
+        </div>
+        <div class="control-section">
+            <h3>Display</h3>
+            <button id="fullscreen-btn" class="control-btn fullscreen-btn">Enter Fullscreen</button>
+            <button id="text-fullscreen-btn" class="control-btn">Text Fullscreen</button>
+            <button id="timer-fullscreen-btn" class="control-btn">Timer Fullscreen</button>
+        </div>
+    </div>
+
+    <!-- Main Display -->
+    <div id="main-display" class="main-display">
+        <div id="text-display" class="text-display">Click to edit text</div>
+        <div id="timer-display" class="timer-display">
+            <span id="minutes">05</span>:<span id="seconds">00</span>
+        </div>
+    </div>
+
+    <!-- Alert Overlay -->
+    <div id="alert-overlay" class="alert-overlay hidden">
+        <div class="alert-content">
+            <h1>TIME'S UP!</h1>
+            <button id="dismiss-alert" class="control-btn">Dismiss</button>
+        </div>
+    </div>
+
+    <!-- Hidden inputs for internal use -->
+    <input type="hidden" id="set-minutes" value="5">
+    <input type="hidden" id="set-seconds" value="0">
+
+    <script src="script.js"></script>
+</body>
+</html>
